@@ -36,9 +36,14 @@ export const Footer: React.FC = () => {
 
           <div className="flex gap-4">
             {[
-              { Icon: Linkedin, href: "https://linkedin.com/in/sukhin-chakma" },
-              { Icon: Twitter, href: "https://twitter.com/sukhin_chakma" },
-              { Icon: Facebook, href: "https://facebook.com/sukhin.chakma" },
+              {
+                Icon: Linkedin,
+                href: " https://www.linkedin.com/in/sukhin-chakma-organicseospecialist",
+              },
+              {
+                Icon: Facebook,
+                href: " https://www.facebook.com/profile.php?id=100078973791869",
+              },
               { Icon: FaWhatsapp, href: "https://wa.me/01571238617" },
             ].map(({ Icon, href }, i) => (
               <a
@@ -177,7 +182,9 @@ export const Footer: React.FC = () => {
       flex flex-col md:flex-row justify-between items-center gap-4 
       text-xs text-slate-500 dark:text-slate-400 transition-colors"
       >
-        <p>&copy; {new Date().getFullYear()} Sukhin Chakma. All rights reserved.</p>
+        <p>
+          &copy; {new Date().getFullYear()} Sukhin Chakma. All rights reserved.
+        </p>
 
         <div className="flex gap-6">
           <a

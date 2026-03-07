@@ -33,27 +33,25 @@ export const Hero: React.FC = () => {
               🚀 Organic SEO Specialist
             </div>
 
-            <h1 className="text-[24px] md:text-[36px] font-display font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-white">
+            <h1 className="text-[32px] md:text-[44px] font-display font-bold leading-[1.05] tracking-tight text-gray-900 dark:text-white">
               Rank Higher. Attract Local Customers. Grow Globally.
             </h1>
 
             <p className="mt-4 max-w-xl text-sm sm:text-base text-gray-800 dark:text-gray-300">
-              Welcome to Sukhinleads, your dedicated Organic SEO partner helping
-              local businesses get discovered online — not just in your city,
-              but around the world.
+              Welcome to Sukhin — your Organic SEO partner helping local
+              businesses get discovered online.
             </p>
 
             <p className="mt-4 max-w-xl text-sm sm:text-base text-gray-800 dark:text-gray-300">
-              We specialize in ethical, long-term SEO strategies that improve
-              your search rankings, increase website traffic and bring real
-              customers to your doorstep. No paid ads. No quick tricks. Just
-              sustainable growth.
+              We use ethical, long-term SEO strategies to boost search rankings,
+              increase traffic and bring real customers — without paid ads or
+              shortcuts.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex gap-4">
               <Link
                 href="/contact"
-                className="px-8 py-4 bg-brand-600 dark:bg-brand-500 hover:bg-brand-700 dark:hover:bg-brand-400 text-white rounded-full font-bold text-lg transition-all shadow-xl shadow-brand-600/25 flex items-center justify-center gap-2 group"
+                className="md:px-8 px-2 py-4 bg-brand-600 dark:bg-brand-500 hover:bg-brand-700 dark:hover:bg-brand-400 text-white rounded-full font-bold md:text-lg text-[12px] transition-all shadow-xl shadow-brand-600/25 flex items-center justify-center gap-2 group flex-1"
               >
                 Get Free SEO Audit
                 <ArrowRight className="group-hover:translate-x-1 transition-transform" />
@@ -61,7 +59,7 @@ export const Hero: React.FC = () => {
 
               <Link
                 href="/case-studies"
-                className="px-8 py-4 glass hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-900 dark:text-white rounded-full font-bold text-lg transition-all flex items-center justify-center gap-2"
+                className="md:px-8 px-2 py-4 glass hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-900 dark:text-white rounded-full font-bold md:text-lg text-[12px] transition-all flex items-center justify-center gap-2  flex-1"
               >
                 View Case Studies
               </Link>

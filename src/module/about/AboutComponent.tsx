@@ -55,16 +55,19 @@ export default function AboutPageComponent() {
               </h1>
 
               <p className="text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
-                I’m Sukhin Chakma, a professional SEO expert and digital
-                marketing consultant with over 2+ years of experience helping
-                businesses rank higher on Google, increase organic traffic and
-                generate sustainable revenue growth.
+                I'm Sukhin Chakma, an Organic SEO Specialist focused on helping
+                businesses grow through sustainable search engine optimization,
+                with hands-on experience in SEO strategy, technical optimization
+                and high-quality link building. I work to improve website
+                visibility, increase organic traffic and attract the right
+                audience.
               </p>
 
               <p className="text-lg text-slate-500 dark:text-slate-400 leading-relaxed">
-                I specialize in data-driven SEO strategies, technical
-                optimization, high-authority link building, and
-                conversion-focused content optimization.
+                My approach is simple: ethical SEO, data-driven decisions and
+                long-term results. Instead of quick fixes or paid ads, I focus
+                on building strong search foundations that help businesses rank
+                higher on Google and turn visitors into real customers.
               </p>
 
               <div className="p-4 dark:glass rounded-3xl border border-brand-500/20 bg-white/40 dark:bg-white/5">
@@ -87,7 +90,7 @@ export default function AboutPageComponent() {
               <Image
                 src="https://picsum.photos/seed/sukhin-profile/800/1000"
                 alt="Sukhin Chakma Profile"
-                className="rounded-[3rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700"
+                className="rounded-[3rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 w-full"
                 referrerPolicy="no-referrer"
                 width={500}
                 height={500}
