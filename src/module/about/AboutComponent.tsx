@@ -3,6 +3,7 @@
 import { CTA } from "@/components/CTA";
 import { SEOHead } from "@/components/SEOHead";
 import MainContainer from "@/components/shared/container/MainContainer";
+import { Images } from "@/lib/images";
 import {
   Award,
   CheckCircle2,
@@ -88,7 +89,7 @@ export default function AboutPageComponent() {
               className="relative"
             >
               <Image
-                src="https://picsum.photos/seed/sukhin-profile/800/1000"
+                src={Images.hero}
                 alt="Sukhin Chakma Profile"
                 className="rounded-[3rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 w-full"
                 referrerPolicy="no-referrer"

@@ -89,9 +89,9 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="relative"
           >
-            <div className="relative z-10 glass rounded-3xl shadow-2xl overflow-hidden border border-gray-200 dark:border-gray-700">
+            <div className="relative z-10 glass rounded-3xl shadow-2xl overflow-hidden border border-gray-200 dark:border-gray-700 md:w-5/6 w-full mx-auto">
               <Image
-                src={Images.hero}
+                src={Images.banner}
                 alt="SEO Dashboard"
                 className="rounded-2xl w-full h-auto"
                 referrerPolicy="no-referrer"
